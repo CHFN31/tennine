@@ -1,0 +1,82 @@
+.search-extended-results {
+    margin-top: 40px;
+}
+
+.search-albums-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.search-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 40px;
+}
+
+.search-tracks-col,
+.search-artists-col {
+    flex: 1;
+}
+
+.search-tracks-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.search-track-item {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.search-track-main {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-track-text .st-title {
+    font-weight: 600;
+}
+
+.search-track-text .st-meta {
+    font-size: 14px;
+    opacity: .7;
+}
+
+.search-artists-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.search-artist-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.search-artist-thumb img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.search-artist-name {
+    margin-left: 15px;
+    font-weight: 600;
+}
+
+.mini-progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mini-bar {
+    flex: 1;
+}

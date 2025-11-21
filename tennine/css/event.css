@@ -1,0 +1,67 @@
+/* ===== Фильтры ===== */
+
+.filters-group {
+    margin-bottom: 40px;
+}
+
+.filters-title {
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    border-radius: 10px;
+    background: #f3f3f3;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
+    border: 1px solid transparent;
+}
+
+.filter-btn:hover {
+    background: #e8e8e8;
+}
+
+.filter-btn.active {
+    background: #000;
+    color: #fff;
+}
+
+/* ===== Карточки событий ===== */
+
+.event-card {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: .35s ease;
+}
+
+.event-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Кнопки внутри карточки */
+.event-buttons .see-more-btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.event-more-btn {
+    background: #fff !important;
+    color: #000 !important;
+}
+
+.event-more-btn:hover {
+    background: #000 !important;
+    color: #fff !important;
+}

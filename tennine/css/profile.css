@@ -1,0 +1,299 @@
+body {
+    font-family: 'Rubik', sans-serif;
+    background-image: url(/img/bg-img/breadcumb4.jpg);
+    margin: 0;
+    padding: 0;
+}
+
+.profile-area {
+    color: #222;
+    font-family: 'Rubik', sans-serif;
+}
+
+.profile-box {
+    position: relative;
+    top: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    padding: 50px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.avatar-wrapper {
+    text-align: center;
+}
+
+.avatar-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #111;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.avatar-placeholder {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    color: #777;
+    border: 3px solid #ccc;
+}
+
+.avatar-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #222;
+    color: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.avatar-btn:hover {
+    background: rgb(128, 128, 128);
+}
+
+.profile-info h3 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.profile-info p {
+    color: #555;
+}
+
+.divider {
+    margin: 40px 0;
+    border: none;
+    border-top: 2px solid #eee;
+}
+
+.orders-title {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.orders-table-wrapper {
+    overflow-x: auto;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.orders-table thead {
+    background: #222;
+    color: white;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 12px 15px;
+}
+
+.orders-table tbody tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.no-orders {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.favorites-wrapper {
+    margin-top: 20px;
+}
+
+.favorite-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    transition: background 0.2s;
+}
+
+.favorite-track:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.fav-cover {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin-right: 12px;
+    object-fit: cover;
+}
+
+.fav-meta h6 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.fav-meta p {
+    margin: 0;
+    font-size: 13px;
+    color: #5f5f5f;
+}
+
+/* === Мини-плеер для профиля (аналог из home.php) === */
+
+.track-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 60%;
+}
+
+.track-controls .track-play {
+    background: #111;
+    color: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.track-controls .track-play:hover {
+    background: #222;
+    transform: scale(1.07);
+}
+
+.track-controls .track-play.playing {
+    background: linear-gradient(90deg, #ff5a5a, #ff9966);
+}
+
+.track-controls .track-play i {
+    font-size: 16px;
+}
+
+.mini-progress {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 6px;
+    font-size: 12px;
+    color: #555;
+}
+
+.mini-progress .mini-current,
+.mini-progress .mini-duration {
+    min-width: 35px;
+    text-align: center;
+    color: #666;
+}
+
+.mini-progress .mini-bar {
+    flex: 1;
+    appearance: none;
+    height: 4px;
+    border-radius: 5px;
+    background: #e0e0e0;
+    outline: none;
+    cursor: pointer;
+}
+
+.mini-progress .mini-bar::-webkit-slider-thumb {
+    appearance: none;
+    width: 10px;
+    height: 10px;
+    background: linear-gradient(90deg, #ff5a5a, #ff9966);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.mini-progress .mini-bar::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+.favorite-track {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.fav-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fav-cover {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.fav-meta h6 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.fav-meta p {
+    margin: 0;
+    font-size: 13px;
+    color: #666;
+}
+
+.fav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fav-remove-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #e74c3c;
+    transition: 0.2s;
+}
+
+.fav-remove-btn:hover {
+    color: #c0392b;
+}
+
+.mini-progress {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+}
+
+.mini-progress input[type=range] {
+    width: 120px;
+}
